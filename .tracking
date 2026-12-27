@@ -9,3 +9,4 @@ example/workflow.png
 pyproject.toml
 requirements.txt
 utils.py
+web/censor_shape_migration.js
