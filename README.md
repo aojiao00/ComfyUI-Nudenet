@@ -23,7 +23,7 @@ Implementation is base on [notAI-tech/NudeNet](https://github.com/notAI-tech/Nud
 
 ```bash
 cd ComfyUI/custom_nodes/
-git clone https://github.com/phuvinh010701/ComfyUI-NudeNet
+git clone https://github.com/aojiao00/ComfyUI-Nudenet
 ```
 
 2. Install required dependencies
