@@ -1,5 +1,10 @@
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fphuvinh010701%2FComfyUI-Nudenet&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=Views&edge_flat=false)](https://hits.seeyoufarm.com)
 
+# 改动介绍
+- 增加了遮罩图形选择，包括方形、圆形、心形、棱形、三角形、倒三角形。
+- 增加了遮罩放大、缩小功能。
+- 修复了Filtered Labels 节点与Apply Nudenet节点连接不上的问题
+
 # ComfyUI-Nudenet
 
 Nodes for NSFW content filtering. 
