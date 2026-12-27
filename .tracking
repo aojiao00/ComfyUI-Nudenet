@@ -1,0 +1,11 @@
+.github/workflows/publish.yaml
+.gitignore
+LICENCE
+Nudenet.py
+README.md
+__init__.py
+example/nudenet_base_example.json
+example/workflow.png
+pyproject.toml
+requirements.txt
+utils.py
